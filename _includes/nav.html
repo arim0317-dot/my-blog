@@ -17,7 +17,8 @@
         var now = new Date();
         // 시각은 버리고 날짜(자정)끼리 비교
         var diff = Math.round((new Date(p[0], p[1] - 1, p[2]) - new Date(now.getFullYear(), now.getMonth(), now.getDate())) / 864e5);
-        el.textContent = '수료 ' + (diff > 0 ? 'D-' + diff : diff === 0 ? 'D-Day' : 'D+' + -diff);
+        var pad = function (n) { return n < 10 ? '0' + n : '' + n; };
+        el.textContent = diff > 0 ? 'D-' + pad(diff) : diff === 0 ? 'D-Day' : 'D+' + pad(-diff);
       })();
     </script>
     {% if site.post_search %}
