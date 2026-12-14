@@ -26,7 +26,7 @@ navbar-links:
 ################
 
 # 프로필 카드의 GitHub 링크
-github_url: "https://github.com/arim0317-dot/my-blog"
+github_url: "https://github.com/arim0317-dot"
 
 # 홈의 "오늘의 날씨" 위치 (Open-Meteo, 위도/경도). 기본값은 서울.
 weather:
