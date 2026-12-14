@@ -4,10 +4,22 @@
 
   <nav class="site-tabs" aria-label="메인 메뉴">
     <div class="tabs-scroll">
+      <a class="tab-link {% if page.layout == 'home' %}active{% endif %}" href="{{ '/' | relative_url }}" data-filter-type="all">전체 글</a>
       {%- for link in site.navbar-links -%}
       <a class="tab-link {% if page.url == link[1] %}active{% endif %}" href="{{ link[1] | relative_url }}">{{ link[0] }}</a>
       {%- endfor -%}
     </div>
+    <span class="tab-dday" id="bootcamp-dday" data-date="2027-02-16" title="부트캠프 수료일 2027.02.16"></span>
+    <script>
+      (function () {
+        var el = document.getElementById('bootcamp-dday');
+        var p = el.getAttribute('data-date').split('-');
+        var now = new Date();
+        // 시각은 버리고 날짜(자정)끼리 비교
+        var diff = Math.round((new Date(p[0], p[1] - 1, p[2]) - new Date(now.getFullYear(), now.getMonth(), now.getDate())) / 864e5);
+        el.textContent = '수료 ' + (diff > 0 ? 'D-' + diff : diff === 0 ? 'D-Day' : 'D+' + -diff);
+      })();
+    </script>
     {% if site.post_search %}
     <a class="tab-search" id="nav-search-link" href="#" title="검색" aria-label="검색">
       <span id="nav-search-icon" class="fa fa-search" aria-hidden="true"></span>

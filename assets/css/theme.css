@@ -100,6 +100,19 @@ h1, h2, h3, h4, h5, h6 { font-family: var(--serif); font-weight: 600; line-heigh
 
 .tab-search:hover { color: var(--green); text-decoration: none; }
 
+/* 수료 디데이: 검색 아이콘 바로 왼쪽 */
+.tab-dday {
+  position: absolute;
+  right: 2.4rem;
+  top: 50%;
+  transform: translateY(-50%);
+  font-family: var(--serif);
+  font-size: .85rem;
+  font-weight: 600;
+  color: var(--green);
+  white-space: nowrap;
+}
+
 .tab-link:focus-visible,
 .tab-search:focus-visible,
 .filter-link:focus-visible,
@@ -430,7 +443,7 @@ h1, h2, h3, h4, h5, h6 { font-family: var(--serif); font-weight: 600; line-heigh
 @media (max-width: 767px) {
   .site-header { padding-top: 2.5rem; }
   .site-title { font-size: 1.7rem; }
-  .tabs-scroll { justify-content: flex-start; padding: .75rem 2.6rem .75rem .25rem; }
+  .tabs-scroll { justify-content: flex-start; padding: .75rem 8.5rem .75rem .25rem; }
 
   .page-wrap { display: flex; flex-direction: column; gap: 1.5rem; margin-top: 1.25rem; }
   .main { order: 1; }
