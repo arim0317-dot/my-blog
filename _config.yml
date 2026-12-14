@@ -8,6 +8,7 @@ author: "신아림"
 
 url: "https://arim0317-dot.github.io"
 baseurl: "/my-blog"
+timezone: Asia/Seoul   # 없으면 UTC 기준이라 오전 9시 전 글의 날짜·URL이 하루 앞당겨진다
 
 # RSS feed 설명 (https://<url>/feed.xml)
 rss-description: "개발을 배우며 정리하는 학습 블로그"
