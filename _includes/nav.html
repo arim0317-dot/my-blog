@@ -1,19 +1,9 @@
-{%- assign all_cats = "" -%}
-{%- for post in site.posts -%}
-  {%- for c in post.categories -%}{%- assign all_cats = all_cats | append: c | append: "," -%}{%- endfor -%}
-{%- endfor -%}
-{%- assign nav_cats = all_cats | split: "," | uniq | sort -%}
-
 <header class="site-header">
   <a class="site-title" href="{{ '/' | relative_url }}">{{ site.title }}</a>
   {% if page.layout == 'home' and site.tagline %}<p class="site-tagline">{{ site.tagline }}</p>{% endif %}
 
   <nav class="site-tabs" aria-label="메인 메뉴">
     <div class="tabs-scroll">
-      <a class="tab-link {% if page.layout == 'home' %}active{% endif %}" href="{{ '/' | relative_url }}" data-filter-type="all">전체 글</a>
-      {%- for c in nav_cats -%}
-      <a class="tab-link {% if page.categories contains c %}active{% endif %}" href="{{ '/' | relative_url }}?category={{ c | uri_escape }}" data-filter-type="category" data-filter-value="{{ c }}">{{ c }}</a>
-      {%- endfor -%}
       {%- for link in site.navbar-links -%}
       <a class="tab-link {% if page.url == link[1] %}active{% endif %}" href="{{ link[1] | relative_url }}">{{ link[0] }}</a>
       {%- endfor -%}
