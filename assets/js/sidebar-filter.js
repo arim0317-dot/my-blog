@@ -1,8 +1,9 @@
-/* 홈: 사이드바·상단 탭 필터 (카테고리 / 과정). 다른 페이지에서는 탭이 ?category= 링크로 홈으로 이동한다. */
+/* 전체 글(/posts/): 사이드바 필터 (카테고리 / 과정). 홈에서는 필터 링크가 /posts/?category= 로 이동한다. */
 document.addEventListener('DOMContentLoaded', function () {
+  // #all-count 는 전체 글 페이지에만 있다. 홈(최근 글 몇 개만 표시)에서는 링크 이동에 맡긴다.
+  if (!document.getElementById('all-count')) return;
   var cards = document.querySelectorAll('.post-grid > .post-card');
   var sideLinks = document.querySelectorAll('.filter-link');
-  if (!cards.length && !sideLinks.length) return;   // 홈이 아님
 
   var tabLinks = document.querySelectorAll('.tab-link[data-filter-type]');
   var countEl = document.getElementById('all-count');

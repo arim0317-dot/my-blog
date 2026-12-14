@@ -13,6 +13,9 @@ layout: base
 {%- assign module_array = all_modules | split: "," -%}
 {%- assign module_list = module_array | uniq | sort -%}
 {%- assign latest = site.posts.first -%}
+{%- comment -%} page.posts_limit 이 있으면 "홈" 모드(대시보드 + 최근 글 몇 개), 없으면 "전체 글" 모드 {%- endcomment -%}
+{%- assign limit = page.posts_limit -%}
+{%- assign posts_url = '/posts/' | relative_url -%}
 
 <div class="page-wrap">
 
@@ -49,11 +52,11 @@ layout: base
     <section class="card">
       <h2 class="card-title">카테고리</h2>
       <ul class="side-list">
-        <li><a href="#" class="filter-link active" data-filter-type="all"><span>전체 보기</span><em>{{ site.posts.size }}</em></a></li>
+        <li><a href="{{ posts_url }}" class="filter-link {% unless limit %}active{% endunless %}" data-filter-type="all"><span>전체 보기</span><em>{{ site.posts.size }}</em></a></li>
         {%- for c in cat_list -%}
           {%- if c != "" -%}
           {%- assign c_count = cat_array | where_exp: "item", "item == c" -%}
-        <li><a href="#" class="filter-link" data-filter-type="category" data-filter-value="{{ c }}"><span>{{ c }}</span><em>{{ c_count.size }}</em></a></li>
+        <li><a href="{{ posts_url }}?category={{ c | uri_escape }}" class="filter-link" data-filter-type="category" data-filter-value="{{ c }}"><span>{{ c }}</span><em>{{ c_count.size }}</em></a></li>
           {%- endif -%}
         {%- endfor -%}
       </ul>
@@ -63,7 +66,7 @@ layout: base
         {%- for m in module_list -%}
           {%- if m != "" -%}
           {%- assign m_count = module_array | where_exp: "item", "item == m" -%}
-        <li><a href="#" class="filter-link" data-filter-type="module" data-filter-value="{{ m }}"><span>{{ m }}</span><em>{{ m_count.size }}</em></a></li>
+        <li><a href="{{ posts_url }}?module={{ m | uri_escape }}" class="filter-link" data-filter-type="module" data-filter-value="{{ m }}"><span>{{ m }}</span><em>{{ m_count.size }}</em></a></li>
           {%- endif -%}
         {%- endfor -%}
       </ul>
@@ -106,6 +109,7 @@ layout: base
   </aside>
 
   <main class="main">
+    {% if limit %}
     {% assign wx = site.weather %}
     <section class="weather" id="weather" data-lat="{{ wx.lat | default: 37.5665 }}" data-lon="{{ wx.lon | default: 126.978 }}" data-city="{{ wx.city | default: '서울' }}" aria-label="오늘의 날씨">
       <div class="weather-main">
@@ -142,14 +146,21 @@ layout: base
       </a>
     </div>
     {% endif %}
+    {% endif %}
 
     <section class="all-posts" id="all-posts">
       <div class="all-head">
+        {% if limit %}
+        <h2>최근 글</h2>
+        <a class="all-count all-more" href="{{ posts_url }}">전체 글 {{ site.posts.size }}편 보기 &rarr;</a>
+        {% else %}
         <h2>전체 글</h2>
-        <span class="all-count" id="all-count">{{ site.posts.size | minus: 1 }}편</span>
+        <span class="all-count" id="all-count">{{ site.posts.size }}편</span>
+        {% endif %}
       </div>
+      {%- if limit -%}{%- assign offset = 1 -%}{%- else -%}{%- assign offset = 0 -%}{%- assign limit = site.posts.size -%}{%- endif -%}
       <ul class="post-grid" role="list">
-        {%- for post in site.posts offset: 1 -%}
+        {%- for post in site.posts offset: offset limit: limit -%}
         {%- assign post_cats = "" -%}
         {%- for c in post.categories -%}{%- assign post_cats = post_cats | append: c | append: "|" -%}{%- endfor -%}
         <li class="post-card" data-categories="{{ post_cats }}" data-module="{{ post.module }}">
@@ -163,6 +174,7 @@ layout: base
         {%- endfor -%}
       </ul>
       <p class="no-result" id="no-result" hidden>이 조건에 맞는 글이 아직 없어요.</p>
+      {% if page.posts_limit %}<p class="all-more-wrap"><a class="all-more-btn" href="{{ posts_url }}">전체 글 보러 가기 &rarr;</a></p>{% endif %}
     </section>
   </main>
 

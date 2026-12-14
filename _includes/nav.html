@@ -4,7 +4,8 @@
 
   <nav class="site-tabs" aria-label="메인 메뉴">
     <div class="tabs-scroll">
-      <a class="tab-link {% if page.layout == 'home' %}active{% endif %}" href="{{ '/' | relative_url }}" data-filter-type="all">전체 글</a>
+      <a class="tab-link {% if page.layout == 'home' and page.posts_limit %}active{% endif %}" href="{{ '/' | relative_url }}">홈</a>
+      <a class="tab-link {% if page.url == '/posts/' %}active{% endif %}" href="{{ '/posts/' | relative_url }}">전체 글</a>
       {%- for link in site.navbar-links -%}
       <a class="tab-link {% if page.url == link[1] %}active{% endif %}" href="{{ link[1] | relative_url }}">{{ link[0] }}</a>
       {%- endfor -%}

@@ -9,7 +9,7 @@ layout: base
   <article class="post-wrap">
     <header class="post-head">
       <p class="post-kicker">
-        {% if page.categories[0] %}<a href="{{ '/' | relative_url }}?category={{ page.categories[0] | uri_escape }}">{{ page.categories[0] }}</a>{% endif %}
+        {% if page.categories[0] %}<a href="{{ '/posts/' | relative_url }}?category={{ page.categories[0] | uri_escape }}">{{ page.categories[0] }}</a>{% endif %}
         {% if page.module %}<span class="module-badge">{{ page.module }}</span>{% endif %}
       </p>
       <h1>{{ page.title | strip_html }}</h1>
