@@ -5,7 +5,7 @@ date: 2026-12-15 10:00:00 +0900
 categories: [Spring]
 tags: [spring, rest-api, responseentity, http-status, restcontroller]
 mermaid: true
-module: "Module 3"
+module: "Module 4"
 ---
 
 ## 들어가며 (Situation)

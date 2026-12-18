@@ -5,7 +5,7 @@ date: 2026-12-15 11:00:00 +0900
 categories: [Spring]
 tags: [spring, swagger, springdoc, postman, http-client]
 mermaid: true
-module: "Module 3"
+module: "Module 4"
 ---
 
 ## 들어가며 (Situation)

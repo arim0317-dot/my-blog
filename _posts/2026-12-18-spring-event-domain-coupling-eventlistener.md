@@ -5,7 +5,7 @@ date: 2026-12-18 09:00:00 +0900
 categories: [Spring]
 tags: [spring, application-event, eventlistener, coupling, bounded-context]
 mermaid: true
-module: "Module 3"
+module: "Module 4"
 ---
 
 ## 들어가며 (Situation)

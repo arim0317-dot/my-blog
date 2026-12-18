@@ -5,7 +5,7 @@ date: 2026-12-18 10:00:00 +0900
 categories: [Spring]
 tags: [spring, transactional-event-listener, after-commit, requires-new, transaction]
 mermaid: true
-module: "Module 3"
+module: "Module 4"
 ---
 
 ## 들어가며 (Situation)
