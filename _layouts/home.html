@@ -111,7 +111,8 @@ layout: base
   <main class="main">
     {% if limit %}
     {% assign wx = site.weather %}
-    <section class="weather" id="weather" data-lat="{{ wx.lat | default: 37.5665 }}" data-lon="{{ wx.lon | default: 126.978 }}" data-city="{{ wx.city | default: '서울' }}" aria-label="오늘의 날씨">
+    {% capture wx_query %}{{ wx.city | default: '서울' }} 날씨{% endcapture %}
+    <a class="weather" id="weather" href="https://search.naver.com/search.naver?query={{ wx_query | url_encode }}" target="_blank" rel="noopener" title="네이버 날씨에서 자세히 보기" data-lat="{{ wx.lat | default: 37.5665 }}" data-lon="{{ wx.lon | default: 126.978 }}" data-city="{{ wx.city | default: '서울' }}" aria-label="오늘의 날씨 (네이버 날씨로 이동)">
       <div class="weather-main">
         <span class="weather-icon" id="weather-icon" aria-hidden="true">·</span>
         <div>
@@ -126,7 +127,7 @@ layout: base
         <div><dt>체감</dt><dd id="weather-feel">-</dd></div>
         <div><dt>습도</dt><dd id="weather-hum">-</dd></div>
       </dl>
-    </section>
+    </a>
 
     {% if latest %}
     <div class="featured">
