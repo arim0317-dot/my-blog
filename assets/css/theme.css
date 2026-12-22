@@ -484,6 +484,7 @@ a.all-more:hover { color: var(--green); }
   transition: background-color .15s ease, color .15s ease, border-color .15s ease;
 }
 
+.profile-portfolio { margin-top: .45rem; }
 .profile-github:hover { background: var(--green); border-color: var(--green); color: #fff; text-decoration: none; }
 .profile-github:focus-visible { outline: 2px solid var(--green); outline-offset: 2px; }
 

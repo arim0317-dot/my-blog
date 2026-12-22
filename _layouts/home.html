@@ -36,6 +36,9 @@ layout: base
       {% if site.github_url %}
       <a class="profile-github" href="{{ site.github_url }}" target="_blank" rel="noopener"><span class="fab fa-github" aria-hidden="true"></span> GitHub</a>
       {% endif %}
+      {% if site.portfolio_url %}
+      <a class="profile-github profile-portfolio" href="{{ site.portfolio_url }}" target="_blank" rel="noopener"><span class="fas fa-briefcase" aria-hidden="true"></span> Portfolio</a>
+      {% endif %}
       <div class="profile-stats">
         <div><span>글</span><strong>{{ site.posts.size }}</strong></div>
         <div><span>카테고리</span><strong>{{ cat_list.size }}</strong></div>
