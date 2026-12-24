@@ -2,6 +2,7 @@
 layout: post
 title: "라우터 설정 코드가 사라졌다 - Next.js App Router, 폴더가 곧 URL이 되는 파일 기반 라우팅"
 date: 2026-12-14 08:20:00 +0900
+series: "Next.js"
 categories: [Next.js]
 tags: [nextjs, app-router, routing, dynamic-route, typescript]
 mermaid: true

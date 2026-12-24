@@ -2,6 +2,7 @@
 layout: post
 title: "백엔드 API를 호출해서 화면에 그리기 - useEffect + fetch + state의 흐름과 '무한 요청' 함정"
 date: 2026-11-26 10:10:00 +0900
+series: "React"
 categories: [React]
 tags: [react, fetch, useeffect, api, async-await]
 mermaid: true

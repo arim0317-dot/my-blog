@@ -2,6 +2,7 @@
 layout: post
 title: "구현만 하는 개발자에서 운영하는 개발자로 - Spring Actuator로 서버 안을 들여다보기 (health, metrics, loggers)"
 date: 2026-12-22 10:00:00 +0900
+series: "Observability"
 categories: [Spring]
 tags: [spring, actuator, observability, health-check, monitoring]
 mermaid: true

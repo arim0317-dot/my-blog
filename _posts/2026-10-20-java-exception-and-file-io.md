@@ -2,6 +2,7 @@
 layout: post
 title: "프로그램이 갑자기 죽는 문제를 예외 처리와 파일 입출력으로 다루기"
 date: 2026-10-20 09:00:00 +0900
+series: "Java 기초"
 categories: [Java]
 tags: [java, exception, try-catch, custom-exception, file-io]
 mermaid: true

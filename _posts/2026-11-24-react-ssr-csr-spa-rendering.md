@@ -2,6 +2,7 @@
 layout: post
 title: "같은 URL인데 서버가 주는 게 다르다 - SSR·CSR·SPA와 React·Next의 렌더링 차이"
 date: 2026-11-24 10:00:00 +0900
+series: "React"
 categories: [React]
 tags: [react, ssr, csr, spa, nextjs]
 mermaid: true

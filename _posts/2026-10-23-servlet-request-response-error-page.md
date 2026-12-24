@@ -2,6 +2,7 @@
 layout: post
 title: "폼에 입력한 값은 어떻게 자바까지 올까? 요청 파라미터·응답·에러 페이지 쉽게 이해하기"
 date: 2026-10-23 09:00:00 +0900
+series: "Servlet"
 categories: [Java]
 tags: [java, servlet, request-parameter, response, error-page]
 mermaid: true

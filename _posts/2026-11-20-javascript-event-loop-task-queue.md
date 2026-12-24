@@ -2,6 +2,7 @@
 layout: post
 title: "싱글 스레드인데 어떻게 동시에 일할까? 호출 스택·태스크 큐·마이크로태스크 큐와 이벤트 루프"
 date: 2026-11-20 13:10:00 +0900
+series: "JavaScript 비동기"
 categories: [JavaScript]
 tags: [javascript, event-loop, task-queue, microtask, call-stack]
 mermaid: true

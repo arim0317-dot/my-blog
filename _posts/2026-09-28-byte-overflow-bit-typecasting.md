@@ -2,6 +2,7 @@
 layout: post
 title: "같은 값 10인데 왜 자료형이 다를까 — Java 변수·형변환·연산자 정리"
 date: 2026-09-28 15:30:00 +0900
+series: "Java 기초"
 categories: [Java]
 tags: [java, 자료형, 형변환, 연산자, 비트]
 mermaid: true

@@ -2,6 +2,7 @@
 layout: post
 title: "React는 화면을 어떻게 그릴까? createElement, 엘리먼트, 컴포넌트, 가상 DOM 첫걸음"
 date: 2026-11-23 10:00:00 +0900
+series: "React"
 categories: [React]
 tags: [react, createelement, virtual-dom, element, component]
 mermaid: true

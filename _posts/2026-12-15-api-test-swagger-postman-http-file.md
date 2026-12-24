@@ -2,6 +2,7 @@
 layout: post
 title: "화면 없이 API를 테스트하는 3가지 방법 - Swagger, Postman, .http 파일 비교"
 date: 2026-12-15 11:00:00 +0900
+series: "REST API"
 categories: [Spring]
 tags: [spring, swagger, springdoc, postman, http-client]
 mermaid: true

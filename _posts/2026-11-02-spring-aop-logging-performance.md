@@ -2,6 +2,7 @@
 layout: post
 title: "메소드마다 복붙한 로그·성능 측정 코드를 AOP로 한곳에 모으기"
 date: 2026-11-02 11:00:00 +0900
+series: "Spring 핵심 원리"
 categories: [Spring]
 tags: [spring, aop, aspectj, advice, pointcut]
 mermaid: true

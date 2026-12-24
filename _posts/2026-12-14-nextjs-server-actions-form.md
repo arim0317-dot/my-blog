@@ -2,6 +2,7 @@
 layout: post
 title: "API 없이 서버 함수를 호출한다 - Next.js Server Actions, useFormStatus, useActionState"
 date: 2026-12-14 09:00:00 +0900
+series: "Next.js"
 categories: [Next.js]
 tags: [nextjs, server-actions, use-server, useformstatus, useactionstate]
 mermaid: true

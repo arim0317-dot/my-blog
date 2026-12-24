@@ -2,6 +2,7 @@
 layout: post
 title: "useEffect 없이 데이터를 가져온다 - Next.js 서버 컴포넌트 fetch vs CSR, loading·error, 포켓몬 도감"
 date: 2026-12-14 08:40:00 +0900
+series: "Next.js"
 categories: [Next.js]
 tags: [nextjs, data-fetching, async-component, loading, error-boundary]
 mermaid: true

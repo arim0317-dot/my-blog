@@ -2,6 +2,7 @@
 layout: post
 title: "목록을 그리고, 추가하고, 지우기 - map과 key, 배열 state를 불변으로 바꾸는 법"
 date: 2026-11-25 10:20:00 +0900
+series: "React"
 categories: [React]
 tags: [react, map, key, state, immutability]
 mermaid: true

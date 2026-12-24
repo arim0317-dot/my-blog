@@ -2,6 +2,7 @@
 layout: post
 title: "자바스크립트로 HTML을 만지는 첫걸음 - DOM 요소 노드 취득 5가지 방법"
 date: 2026-11-18 13:10:00 +0900
+series: "JavaScript DOM·이벤트"
 categories: [JavaScript]
 tags: [javascript, dom, getelementbyid, queryselector, htmlcollection]
 mermaid: true

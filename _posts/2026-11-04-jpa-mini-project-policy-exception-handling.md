@@ -2,6 +2,7 @@
 layout: post
 title: "이 검증은 어디서 해야 할까? 입력·도메인·비즈니스 정책 분리와 전역 예외 처리"
 date: 2026-11-04 13:55:00 +0900
+series: "JPA 미니 프로젝트"
 categories: [Spring]
 tags: [spring, validation, domain-policy, exception-handling, controlleradvice]
 mermaid: true

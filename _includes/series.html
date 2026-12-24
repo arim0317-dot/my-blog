@@ -1,0 +1,42 @@
+{%- comment -%}
+  시리즈 내비게이션: 머리말에 series: "이름" 이 같은 글끼리 날짜 순서로 묶는다.
+{%- endcomment -%}
+{%- if page.series -%}
+{%- assign series_posts = site.posts | where: "series", page.series | reverse -%}
+{%- if series_posts.size > 1 -%}
+{%- for p in series_posts -%}
+  {%- if p.url == page.url -%}
+    {%- assign series_index = forloop.index -%}
+    {%- assign prev_i = forloop.index0 | minus: 1 -%}
+    {%- assign next_i = forloop.index0 | plus: 1 -%}
+  {%- endif -%}
+{%- endfor -%}
+<nav class="series-box" aria-label="{{ page.series }} 시리즈 목차">
+  <p class="series-head">
+    <span class="series-label">시리즈</span>
+    <strong>{{ page.series }}</strong>
+    <span class="series-count">{{ series_index }} / {{ series_posts.size }}</span>
+  </p>
+  <details class="series-list"{% if series_posts.size <= 6 %} open{% endif %}>
+    <summary>전체 목록 ({{ series_posts.size }}편)</summary>
+    <ol>
+      {%- for p in series_posts %}
+      {%- if p.url == page.url %}
+      <li class="is-current" aria-current="page"><span>{{ p.title | strip_html }}</span></li>
+      {%- else %}
+      <li><a href="{{ p.url | relative_url }}">{{ p.title | strip_html }}</a></li>
+      {%- endif %}
+      {%- endfor %}
+    </ol>
+  </details>
+  <div class="series-pager">
+    {%- if prev_i >= 0 %}
+    <a href="{{ series_posts[prev_i].url | relative_url }}">&larr; 이전 편</a>
+    {%- else %}<span></span>{% endif %}
+    {%- if next_i < series_posts.size %}
+    <a href="{{ series_posts[next_i].url | relative_url }}">다음 편 &rarr;</a>
+    {%- endif %}
+  </div>
+</nav>
+{%- endif -%}
+{%- endif -%}

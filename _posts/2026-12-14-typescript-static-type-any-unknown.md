@@ -2,6 +2,7 @@
 layout: post
 title: "'10 + \"20\"'이 1020이 되는 JS를 컴파일 시점에 막기 - TypeScript 정적 타입, 타입 추론, any와 unknown"
 date: 2026-12-14 08:00:00 +0900
+series: "TypeScript"
 categories: [TypeScript]
 tags: [typescript, static-typing, any, unknown, tsc]
 mermaid: true

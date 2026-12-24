@@ -2,6 +2,7 @@
 layout: post
 title: "입력창과 주문서를 다루는 법 - 폼 요소 값, focus·change·input, submit 검증"
 date: 2026-11-18 13:30:00 +0900
+series: "JavaScript DOM·이벤트"
 categories: [JavaScript]
 tags: [javascript, form, event, submit, validation]
 mermaid: true

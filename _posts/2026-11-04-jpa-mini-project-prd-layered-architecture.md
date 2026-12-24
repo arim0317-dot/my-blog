@@ -2,6 +2,7 @@
 layout: post
 title: "코드보다 문서를 먼저 - PRD로 JPA 미니 프로젝트의 뼈대 잡기"
 date: 2026-11-04 13:50:00 +0900
+series: "JPA 미니 프로젝트"
 categories: [Spring]
 tags: [jpa, spring-boot, prd, layered-architecture, mini-project]
 mermaid: true

@@ -2,6 +2,7 @@
 layout: post
 title: "JDBC 코드가 뒤엉키지 않게 계층으로 나누기 - View·Controller·Service·DAO로 메뉴 조회 구현"
 date: 2026-10-20 09:55:00 +0900
+series: "JDBC"
 categories: [Java]
 tags: [java, jdbc, layered-architecture, dao, service, controller, dto]
 mermaid: true

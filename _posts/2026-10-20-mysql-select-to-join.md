@@ -2,6 +2,7 @@
 layout: post
 title: "MySQL 조회 문법 한 번에 정리하기 - SELECT부터 GROUP BY, JOIN까지"
 date: 2026-10-20 09:10:00 +0900
+series: "MySQL"
 categories: [MySQL]
 tags: [mysql, sql, select, where, group-by, join]
 mermaid: true

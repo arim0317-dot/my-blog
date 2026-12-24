@@ -2,6 +2,7 @@
 layout: post
 title: "Java 제네릭과 컬렉션 정리 - 타입 안전성부터 List·Set·Map까지"
 date: 2026-10-19 15:00:00 +0900
+series: "Java 기초"
 categories: [Java]
 tags: [java, generic, collection, list, set, map]
 mermaid: true

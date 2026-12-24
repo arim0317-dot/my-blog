@@ -2,6 +2,7 @@
 layout: post
 title: "JDBC로 조회할 때 겪는 4가지 불편함, JPA는 어떻게 풀까? (패러다임 불일치와 동일성 보장)"
 date: 2026-11-02 13:30:00 +0900
+series: "JPA"
 categories: [JPA]
 tags: [jpa, orm, jdbc, entity, spring-data-jpa]
 mermaid: true

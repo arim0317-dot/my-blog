@@ -2,6 +2,7 @@
 layout: post
 title: "서버 값을 HTML에 꽂아 넣는 법 - Thymeleaf 표현식, 제어문, Fragment 쉽게 정리"
 date: 2026-11-02 15:00:00 +0900
+series: "Spring MVC"
 categories: [Spring]
 tags: [thymeleaf, spring-mvc, template-engine, fragment, spring-boot]
 mermaid: true

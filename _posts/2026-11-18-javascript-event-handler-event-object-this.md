@@ -2,6 +2,7 @@
 layout: post
 title: "버튼을 눌렀을 때 코드를 실행하려면? 이벤트 핸들러 3가지 방식과 이벤트 객체, this"
 date: 2026-11-18 13:20:00 +0900
+series: "JavaScript DOM·이벤트"
 categories: [JavaScript]
 tags: [javascript, event, addeventlistener, event-object, this]
 mermaid: true

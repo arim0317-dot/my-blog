@@ -2,6 +2,7 @@
 layout: post
 title: "컴포넌트가 서버에서 실행된다 - Next.js 서버 컴포넌트와 클라이언트 컴포넌트, 'use client' 경계"
 date: 2026-12-14 08:30:00 +0900
+series: "Next.js"
 categories: [Next.js]
 tags: [nextjs, server-component, client-component, use-client, hydration]
 mermaid: true

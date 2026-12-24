@@ -2,6 +2,7 @@
 layout: post
 title: "서블릿 요청은 누가 받고 어떻게 동시에 처리될까 - 웹 서버와 WAS, 프로세스와 스레드 정리"
 date: 2026-10-21 09:30:00 +0900
+series: "Servlet"
 categories: [Java]
 tags: [web-server, was, tomcat, process, thread]
 mermaid: true

@@ -2,6 +2,7 @@
 layout: post
 title: "실패에도 이유가 있다 - REST API 설계와 ResponseEntity로 상태 코드 골라 보내기"
 date: 2026-12-15 10:00:00 +0900
+series: "REST API"
 categories: [Spring]
 tags: [spring, rest-api, responseentity, http-status, restcontroller]
 mermaid: true

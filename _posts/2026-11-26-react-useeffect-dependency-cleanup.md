@@ -2,6 +2,7 @@
 layout: post
 title: "화면이 그려진 '이후'에 할 일 - useEffect의 의존성 배열 3가지와 정리 함수"
 date: 2026-11-26 10:00:00 +0900
+series: "React"
 categories: [React]
 tags: [react, useeffect, dependency-array, cleanup, lifecycle]
 mermaid: true

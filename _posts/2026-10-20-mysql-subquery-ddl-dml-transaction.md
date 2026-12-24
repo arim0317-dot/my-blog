@@ -2,6 +2,7 @@
 layout: post
 title: "MySQL 서브쿼리부터 트랜잭션까지 - 조회에서 설계·변경·안전장치로"
 date: 2026-10-20 09:20:00 +0900
+series: "MySQL"
 categories: [MySQL]
 tags: [mysql, subquery, ddl, dml, view, index, transaction]
 mermaid: true

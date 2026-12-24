@@ -2,6 +2,7 @@
 layout: post
 title: "데이터로 결정하기 위한 핵심 비즈니스 지표 - Interceptor, AOP, Micrometer로 커스텀 메트릭 설계하기"
 date: 2026-12-22 11:00:00 +0900
+series: "Observability"
 categories: [Spring]
 tags: [spring, micrometer, custom-metrics, aop, interceptor]
 mermaid: true

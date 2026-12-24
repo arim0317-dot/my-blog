@@ -2,6 +2,7 @@
 layout: post
 title: "1초 걸리던 강좌 목록 조회가 0.1ms로 - @Cacheable, 캐시 히트/미스, 갱신·파기와 TTL"
 date: 2026-12-21 10:00:00 +0900
+series: "Spring Cache"
 categories: [Spring]
 tags: [spring, cache, cacheable, caffeine, ttl]
 mermaid: true

@@ -2,6 +2,7 @@
 layout: post
 title: "Java 객체지향 프로그래밍 정리 - 클래스부터 다형성까지"
 date: 2026-10-07 15:00:00 +0900
+series: "Java 기초"
 categories: [Java]
 tags: [java, oop, 캡슐화, 상속, 다형성]
 mermaid: true

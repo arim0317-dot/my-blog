@@ -2,6 +2,7 @@
 layout: post
 title: "메뉴를 눌러도 새로고침이 없는 이유 - react-router-dom, Layout·Outlet, NavLink, CSS Module"
 date: 2026-11-24 10:20:00 +0900
+series: "React"
 categories: [React]
 tags: [react, react-router, outlet, navlink, css-module]
 mermaid: true

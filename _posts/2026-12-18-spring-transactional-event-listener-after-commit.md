@@ -2,6 +2,7 @@
 layout: post
 title: "결제가 확정된 뒤에 움직인다 - @TransactionalEventListener와 AFTER_COMMIT의 REQUIRES_NEW 함정"
 date: 2026-12-18 10:00:00 +0900
+series: "Spring Event·Async"
 categories: [Spring]
 tags: [spring, transactional-event-listener, after-commit, requires-new, transaction]
 mermaid: true

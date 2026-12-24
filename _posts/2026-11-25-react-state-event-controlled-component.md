@@ -2,6 +2,7 @@
 layout: post
 title: "값은 바뀌는데 화면이 안 바뀐다 - useState와 리렌더링, 이벤트 처리, 제어 컴포넌트"
 date: 2026-11-25 10:10:00 +0900
+series: "React"
 categories: [React]
 tags: [react, usestate, event, controlled-component, rerender]
 mermaid: true

@@ -2,6 +2,7 @@
 layout: post
 title: "\"캐시를 왜 썼어요?\"에 근거로 답하기 - Prometheus, Grafana, k6로 지표를 쌓고 부하 테스트하기"
 date: 2026-12-23 12:00:00 +0900
+series: "Observability"
 categories: [Spring]
 tags: [prometheus, grafana, k6, slo, observability]
 mermaid: true

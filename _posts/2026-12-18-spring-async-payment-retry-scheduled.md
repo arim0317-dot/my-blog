@@ -2,6 +2,7 @@
 layout: post
 title: "결제 시스템이 3초씩 걸리고 가끔 응답이 없다 - 202 Accepted, @Retryable, @Scheduled로 결제 마무리하기"
 date: 2026-12-18 11:30:00 +0900
+series: "Spring Event·Async"
 categories: [Spring]
 tags: [spring, async, retryable, scheduled, idempotency]
 mermaid: true

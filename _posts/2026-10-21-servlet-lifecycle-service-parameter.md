@@ -2,6 +2,7 @@
 layout: post
 title: "브라우저 요청이 자바 코드까지 오는 길 - 서블릿 생명주기, service/doGet/doPost, 요청 파라미터 정리"
 date: 2026-10-21 09:00:00 +0900
+series: "Servlet"
 categories: [Java]
 tags: [java, servlet, jakarta, http, request-parameter]
 mermaid: true

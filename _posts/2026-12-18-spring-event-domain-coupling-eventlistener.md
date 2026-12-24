@@ -2,6 +2,7 @@
 layout: post
 title: "알림이 실패했는데 결제까지 취소된다? 도메인 간 강한 결합을 Spring Event로 끊기"
 date: 2026-12-18 09:00:00 +0900
+series: "Spring Event·Async"
 categories: [Spring]
 tags: [spring, application-event, eventlistener, coupling, bounded-context]
 mermaid: true

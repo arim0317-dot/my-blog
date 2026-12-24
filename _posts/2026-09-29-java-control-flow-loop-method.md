@@ -2,6 +2,7 @@
 layout: post
 title: "Java 제어문·반복문·메소드 정리"
 date: 2026-09-29 15:00:00 +0900
+series: "Java 기초"
 categories: [Java]
 tags: [java, 제어문, 반복문, 메소드, method]
 mermaid: true

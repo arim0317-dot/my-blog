@@ -2,6 +2,7 @@
 layout: post
 title: "1억 명에게 알림을 보내느라 응답이 멈춘다면 - 프로세스와 스레드, @Async와 스레드 풀"
 date: 2026-12-18 11:00:00 +0900
+series: "Spring Event·Async"
 categories: [Spring]
 tags: [spring, async, thread-pool, completablefuture, thread]
 mermaid: true

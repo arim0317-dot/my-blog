@@ -2,6 +2,7 @@
 layout: post
 title: "Java 개발자가 JavaScript에서 가장 먼저 헷갈리는 것 - 동적 타입, const, 객체 리터럴"
 date: 2026-11-17 13:00:00 +0900
+series: "JavaScript 기초"
 categories: [JavaScript]
 tags: [javascript, variable, dynamic-typing, const, object]
 mermaid: true

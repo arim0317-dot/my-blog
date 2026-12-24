@@ -2,6 +2,7 @@
 layout: post
 title: "컴포넌트를 파일로 쪼갰더니 생긴 일 - Vite 프로젝트, export default와 export, import 오류"
 date: 2026-11-24 10:10:00 +0900
+series: "React"
 categories: [React]
 tags: [react, vite, import, export, component]
 mermaid: true

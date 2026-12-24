@@ -2,6 +2,7 @@
 layout: post
 title: "redirect하면 값이 사라지는 문제를 쿠키·세션으로 풀고, 필터로 로그인 검사 한곳에 모으기"
 date: 2026-10-23 11:00:00 +0900
+series: "Servlet"
 categories: [Java]
 tags: [java, servlet, cookie, session, filter]
 mermaid: true

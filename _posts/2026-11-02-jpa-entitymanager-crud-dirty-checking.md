@@ -2,6 +2,7 @@
 layout: post
 title: "UPDATE 메소드가 없는데 수정이 된다고? EntityManager CRUD와 쓰기 지연, 변경 감지(Dirty Checking)"
 date: 2026-11-02 14:00:00 +0900
+series: "JPA"
 categories: [JPA]
 tags: [jpa, entitymanager, persistence-context, dirty-checking, transaction]
 mermaid: true

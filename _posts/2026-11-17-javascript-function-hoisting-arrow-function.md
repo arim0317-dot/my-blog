@@ -2,6 +2,7 @@
 layout: post
 title: "함수 선언문은 호출이 되는데 함수 표현식은 왜 에러일까? 호이스팅과 화살표 함수"
 date: 2026-11-17 13:10:00 +0900
+series: "JavaScript 기초"
 categories: [JavaScript]
 tags: [javascript, function, hoisting, arrow-function, tdz]
 mermaid: true

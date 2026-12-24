@@ -2,6 +2,7 @@
 layout: post
 title: "화면에서 서버 데이터를 가져오려면? fetch로 API 호출하기와 Response·JSON 변환"
 date: 2026-11-20 13:30:00 +0900
+series: "JavaScript 비동기"
 categories: [JavaScript]
 tags: [javascript, fetch, api, json, async-await]
 mermaid: true

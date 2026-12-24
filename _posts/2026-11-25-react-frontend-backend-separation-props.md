@@ -2,6 +2,7 @@
 layout: post
 title: "화면을 누가 정하는가 - 모듈2(@Controller)에서 모듈3(@RestController)으로, 그리고 props로 이어지는 컴포넌트 트리"
 date: 2026-11-25 10:00:00 +0900
+series: "React"
 categories: [React]
 tags: [react, props, restcontroller, frontend, backend]
 mermaid: true

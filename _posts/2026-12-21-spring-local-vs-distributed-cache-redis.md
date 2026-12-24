@@ -2,6 +2,7 @@
 layout: post
 title: "서버가 두 대가 되면 캐시는 어디에 둘까 - 로컬 캐시 vs 분산 캐시(Redis)"
 date: 2026-12-21 11:00:00 +0900
+series: "Spring Cache"
 categories: [Spring]
 tags: [spring, cache, redis, distributed-cache, caffeine]
 mermaid: true

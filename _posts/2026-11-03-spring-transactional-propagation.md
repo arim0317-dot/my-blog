@@ -2,6 +2,7 @@
 layout: post
 title: "서비스가 서비스를 부르면 트랜잭션은 몇 개일까? @Transactional 전파(Propagation) 정리"
 date: 2026-11-03 11:20:00 +0900
+series: "Spring 트랜잭션"
 categories: [Spring]
 tags: [spring, transactional, propagation, requires-new, nested]
 mermaid: true

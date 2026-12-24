@@ -2,6 +2,7 @@
 layout: post
 title: "로그인 후 새로고침하면 왜 또 실행될까? forward와 redirect 차이 쉽게 이해하기"
 date: 2026-10-23 10:00:00 +0900
+series: "Servlet"
 categories: [Java]
 tags: [java, servlet, forward, redirect, http]
 mermaid: true

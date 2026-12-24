@@ -2,6 +2,7 @@
 layout: post
 title: "for문 없이 배열 다루기 - forEach, map, filter 고차함수와 ==, === 비교"
 date: 2026-11-17 13:20:00 +0900
+series: "JavaScript 기초"
 categories: [JavaScript]
 tags: [javascript, array, higher-order-function, map, filter]
 mermaid: true

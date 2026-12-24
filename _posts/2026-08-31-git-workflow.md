@@ -2,6 +2,7 @@
 layout: post
 title: "이번 주 배운 Git 명령어 정리"
 date: 2026-08-31
+series: "Git & GitHub"
 module: "Module 1"
 categories: [Git]
 ---

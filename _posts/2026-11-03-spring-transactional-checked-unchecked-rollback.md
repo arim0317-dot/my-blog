@@ -2,6 +2,7 @@
 layout: post
 title: "예외가 났는데 롤백이 안 된다? @Transactional의 Checked·Unchecked 예외 처리"
 date: 2026-11-03 11:10:00 +0900
+series: "Spring 트랜잭션"
 categories: [Spring]
 tags: [spring, transactional, rollback, checked-exception, rollbackfor]
 mermaid: true

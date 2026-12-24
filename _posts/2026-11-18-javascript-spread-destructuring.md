@@ -2,6 +2,7 @@
 layout: post
 title: "배열을 복사했는데 원본이 바뀐다? 스프레드 문법과 구조 분해 할당"
 date: 2026-11-18 13:00:00 +0900
+series: "JavaScript 기초"
 categories: [JavaScript]
 tags: [javascript, spread-syntax, destructuring, shallow-copy, reference]
 mermaid: true

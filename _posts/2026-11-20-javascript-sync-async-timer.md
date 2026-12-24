@@ -2,6 +2,7 @@
 layout: post
 title: "떡볶이가 익는 3초 동안 손님을 못 받는다면? 동기 vs 비동기와 setTimeout·setInterval"
 date: 2026-11-20 13:00:00 +0900
+series: "JavaScript 비동기"
 categories: [JavaScript]
 tags: [javascript, async, sync, settimeout, setinterval]
 mermaid: true

@@ -2,6 +2,7 @@
 layout: post
 title: "\"안녕\"을 검색하면 \"안녕하세요\"도 나온다 - Loki 구조화 로그, MDC, Grafana 알람으로 로그를 데이터로 쓰기"
 date: 2026-12-24 13:00:00 +0900
+series: "Observability"
 categories: [Spring]
 tags: [loki, logback, mdc, grafana-alert, observability]
 mermaid: true

@@ -2,6 +2,7 @@
 layout: post
 title: "우선순위 때문에 안 먹히던 CSS, 선택자부터 제대로 정리하기"
 date: 2026-09-04 16:08:00 +0900
+series: "HTML·CSS"
 categories: [Frontend]
 tags: [css, 웹개발, 부트캠프, 기초]
 mermaid: true

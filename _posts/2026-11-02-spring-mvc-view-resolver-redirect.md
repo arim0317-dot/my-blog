@@ -2,6 +2,7 @@
 layout: post
 title: "뷰 이름만 return했는데 화면이 열리는 이유 - ViewResolver, redirect, RedirectAttributes(Flash)"
 date: 2026-11-02 13:00:00 +0900
+series: "Spring MVC"
 categories: [Spring]
 tags: [spring-mvc, viewresolver, redirect, flash-attribute, modelandview]
 mermaid: true

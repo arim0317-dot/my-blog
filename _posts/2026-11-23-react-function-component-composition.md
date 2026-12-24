@@ -2,6 +2,7 @@
 layout: post
 title: "화면을 레고처럼 조립하기 - 함수형 컴포넌트와 컴포넌트 합성(Composition)"
 date: 2026-11-23 10:20:00 +0900
+series: "React"
 categories: [React]
 tags: [react, function-component, composition, jsx, component]
 mermaid: true

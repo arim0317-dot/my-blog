@@ -2,6 +2,7 @@
 layout: post
 title: "HTML을 언제 만들 것인가 - Next.js 렌더링 전략 SSG·SSR·ISR을 빌드해서 확인하고, 스트리밍(Suspense)까지"
 date: 2026-12-14 08:50:00 +0900
+series: "Next.js"
 categories: [Next.js]
 tags: [nextjs, ssg, ssr, isr, streaming, suspense]
 mermaid: true

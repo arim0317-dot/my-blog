@@ -2,6 +2,7 @@
 layout: post
 title: "createElement가 너무 길어서 만든 문법 - JSX, Babel, 중괄호 표현식, Fragment"
 date: 2026-11-23 10:10:00 +0900
+series: "React"
 categories: [React]
 tags: [react, jsx, babel, fragment, classname]
 mermaid: true

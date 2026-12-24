@@ -2,6 +2,7 @@
 layout: post
 title: "예외 처리와 공통 로직을 한곳에 - @ExceptionHandler, @ControllerAdvice, HandlerInterceptor"
 date: 2026-11-02 14:00:00 +0900
+series: "Spring MVC"
 categories: [Spring]
 tags: [spring-mvc, exceptionhandler, controlleradvice, interceptor, webmvcconfigurer]
 mermaid: true

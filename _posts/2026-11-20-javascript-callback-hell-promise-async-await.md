@@ -2,6 +2,7 @@
 layout: post
 title: "콜백 지옥에서 탈출하기 - 콜백 vs Promise vs async/await 비교"
 date: 2026-11-20 13:20:00 +0900
+series: "JavaScript 비동기"
 categories: [JavaScript]
 tags: [javascript, promise, async-await, callback-hell, error-handling]
 mermaid: true

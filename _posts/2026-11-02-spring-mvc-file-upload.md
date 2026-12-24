@@ -2,6 +2,7 @@
 layout: post
 title: "사진 올리면 서버에 어떻게 저장될까? Spring MVC 파일 업로드와 UUID 파일명, 정적 리소스 연결"
 date: 2026-11-02 14:30:00 +0900
+series: "Spring MVC"
 categories: [Spring]
 tags: [spring-mvc, file-upload, multipartfile, uuid, webmvcconfigurer]
 mermaid: true

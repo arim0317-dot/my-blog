@@ -2,6 +2,7 @@
 layout: post
 title: "결제 수단을 바꿀 때마다 코드를 고쳐야 했다 - IoC 컨테이너와 Bean 스코프로 풀기"
 date: 2026-11-02 09:00:00 +0900
+series: "Spring 핵심 원리"
 categories: [Spring]
 tags: [spring, ioc, bean, scope, singleton]
 mermaid: true

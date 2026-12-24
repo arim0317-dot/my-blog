@@ -2,6 +2,7 @@
 layout: post
 title: "엔티티는 4가지 상태를 오간다 - 비영속·영속·준영속·삭제, 그리고 flush와 merge"
 date: 2026-11-02 14:30:00 +0900
+series: "JPA"
 categories: [JPA]
 tags: [jpa, entity-lifecycle, persistence-context, flush, merge]
 mermaid: true

@@ -2,6 +2,7 @@
 layout: post
 title: "JDBC로 SQL 실행하기 - Statement의 SQL 인젝션 위험을 PreparedStatement로 해결하기"
 date: 2026-10-20 09:50:00 +0900
+series: "JDBC"
 categories: [Java]
 tags: [java, jdbc, statement, preparedstatement, resultset, dto]
 mermaid: true

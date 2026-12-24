@@ -2,6 +2,7 @@
 layout: post
 title: "포켓몬 도감으로 정리하는 React 종합 - [id] 의존성과 '느린 응답이 덮어쓰는' 경쟁 상태"
 date: 2026-11-26 10:20:00 +0900
+series: "React"
 categories: [React]
 tags: [react, pokeapi, useeffect, race-condition, state]
 mermaid: true

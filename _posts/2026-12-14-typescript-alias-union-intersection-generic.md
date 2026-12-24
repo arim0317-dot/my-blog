@@ -2,6 +2,7 @@
 layout: post
 title: "Java의 DTO·null·List<T>를 TypeScript로 - 타입 별칭, 유니온/인터섹션, 제네릭"
 date: 2026-12-14 08:10:00 +0900
+series: "TypeScript"
 categories: [TypeScript]
 tags: [typescript, type-alias, union, intersection, generic]
 mermaid: true

@@ -2,6 +2,7 @@
 layout: post
 title: "서블릿 코드가 이렇게 짧아진다고? Spring MVC 요청 매핑과 파라미터 받기 (@RequestParam, @ModelAttribute)"
 date: 2026-11-02 12:00:00 +0900
+series: "Spring MVC"
 categories: [Spring]
 tags: [spring-boot, spring-mvc, requestmapping, requestparam, modelattribute]
 mermaid: true

@@ -2,6 +2,7 @@
 layout: post
 title: "테이블과 클래스를 어떻게 이어 붙일까 - @Column, @Enumerated, @GeneratedValue 엔티티 매핑"
 date: 2026-11-03 11:00:00 +0900
+series: "JPA"
 categories: [JPA]
 tags: [jpa, entity-mapping, enumerated, generatedvalue, hibernate]
 mermaid: true

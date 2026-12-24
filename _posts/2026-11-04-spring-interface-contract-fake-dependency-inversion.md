@@ -2,6 +2,7 @@
 layout: post
 title: "상대 팀 코드가 없어도 개발하려면? 인터페이스 계약과 Fake로 의존성 역전하기"
 date: 2026-11-04 14:00:00 +0900
+series: "Spring 핵심 원리"
 categories: [Spring]
 tags: [spring, interface, dependency-inversion, fake, collaboration]
 mermaid: true

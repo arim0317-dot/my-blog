@@ -2,6 +2,7 @@
 layout: post
 title: "push 하기 전에 pull 안 해서 겪은 git 충돌"
 date: 2026-08-31
+series: "Git & GitHub"
 module: "Module 1"
 categories: [Git]
 ---

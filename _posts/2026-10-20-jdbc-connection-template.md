@@ -2,6 +2,7 @@
 layout: post
 title: "자바에서 MySQL 연결하기 - 하드코딩된 접속 정보를 JDBCTemplate로 정리하기"
 date: 2026-10-20 09:40:00 +0900
+series: "JDBC"
 categories: [Java]
 tags: [java, jdbc, mysql, connection, properties]
 mermaid: true

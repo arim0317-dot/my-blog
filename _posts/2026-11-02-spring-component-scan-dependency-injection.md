@@ -2,6 +2,7 @@
 layout: post
 title: "Bean이 100개면 @Bean을 100번 쓸 건가? 컴포넌트 스캔과 의존성 주입(DI) 3가지 방식 비교"
 date: 2026-11-02 10:00:00 +0900
+series: "Spring 핵심 원리"
 categories: [Spring]
 tags: [spring, di, component-scan, autowired, constructor-injection]
 mermaid: true
